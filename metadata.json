@@ -1,0 +1,7 @@
+{
+  "name": "open-bom-mrp-planner",
+  "description": "Enterprise Bill of Materials (BOM) & Material Requirements Planning (MRP) Engine",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
